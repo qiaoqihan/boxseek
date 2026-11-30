@@ -1,18 +1,18 @@
 {
-  "versionCode": 33,
-  "versionName": "1.3.2",
-  "releaseNotes": "1.3.2：校园登录会话本地持久化，冷启动直接恢复课表、思源学堂与图书馆；更新弹窗分别标明当前和目标版本；扩展工具文案统一；同步更新西交校园 v43 与扩展工具 v4。",
-  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.2-arm64.apk",
-  "sizeBytes": 28726297,
-  "sha256": "02df041a42a90188fa6b4aa0a1226f76300c28f50aeecca75f30ce936d478493",
+  "versionCode": 34,
+  "versionName": "1.3.3",
+  "releaseNotes": "1.3.3：修复校园账号切换与卸载后的会话残留；SSH 登录失败不再误删已保存凭据；局域网互传增加并发额度和超时保护，更新下载重试不再串状态；计算器新增逐位删除键。",
+  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.3-arm64.apk",
+  "sizeBytes": 28742681,
+  "sha256": "884d499b6794905c856321d32004ef0b884b6b115750cfb31b544a3ba6da552a",
   "downloads": [
     {
       "name": "服务器",
-      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.2-arm64.apk"
+      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.3-arm64.apk"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.2/boxseek-1.3.2-arm64.apk"
+      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.3/boxseek-1.3.3-arm64.apk"
     }
   ]
 }

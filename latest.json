@@ -1,18 +1,18 @@
 {
-  "versionCode": 34,
-  "versionName": "1.3.3",
-  "releaseNotes": "1.3.3：修复校园账号切换与卸载后的会话残留；SSH 登录失败不再误删已保存凭据；局域网互传增加并发额度和超时保护，更新下载重试不再串状态；计算器新增逐位删除键；同步西交校园 v44。",
-  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.3-arm64.apk",
-  "sizeBytes": 28742681,
-  "sha256": "884d499b6794905c856321d32004ef0b884b6b115750cfb31b544a3ba6da552a",
+  "versionCode": 36,
+  "versionName": "1.3.4",
+  "releaseNotes": "1.3.4：全新 2.0 界面，重做首页、工具页与我的页并支持平板和宽屏布局；工具页恢复分类筛选与自动/1/2/3 栏切换，文件工作台新增图片转 PPT；修复校园深链空态白屏，互传二维码改为异步生成并补齐加载与失败状态；同步西交校园 v44。",
+  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.4-arm64.apk",
+  "sizeBytes": 28599124,
+  "sha256": "53e1de698dd64173581093c0f1780f905f18a0f1588b2d8db9894e7ceebe501c",
   "downloads": [
     {
       "name": "服务器",
-      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.3-arm64.apk"
+      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.4-arm64.apk"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.3/boxseek-1.3.3-arm64.apk"
+      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.4/boxseek-1.3.4-arm64.apk"
     }
   ]
 }

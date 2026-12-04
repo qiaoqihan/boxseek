@@ -1,18 +1,18 @@
 {
-  "versionCode": 36,
-  "versionName": "1.3.4",
-  "releaseNotes": "1.3.4：全新 2.0 界面，重做首页、工具页与我的页并支持平板和宽屏布局；工具页恢复分类筛选与自动/1/2/3 栏切换，文件工作台新增图片转 PPT；修复校园深链空态白屏，互传二维码改为异步生成并补齐加载与失败状态；同步西交校园 v44。",
-  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.4-arm64.apk",
-  "sizeBytes": 28599124,
-  "sha256": "53e1de698dd64173581093c0f1780f905f18a0f1588b2d8db9894e7ceebe501c",
+  "versionCode": 37,
+  "versionName": "1.3.5",
+  "releaseNotes": "1.3.5：最低系统支持下调到 Android 10（API 29），HarmonyOS 2/3 等基于 Android 10 的平板和手机可以安装；Android 10 上 WebP 编码回退到系统兼容实现。",
+  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.5-arm64.apk",
+  "sizeBytes": 28615508,
+  "sha256": "4e61b1c0e73019b75fc4224c13468cd3dfffb4b2ec5a2008788ebb03180314ae",
   "downloads": [
     {
       "name": "服务器",
-      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.4-arm64.apk"
+      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.5-arm64.apk"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.4/boxseek-1.3.4-arm64.apk"
+      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.5/boxseek-1.3.5-arm64.apk"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "versionCode": 40,
-  "versionName": "1.3.8",
-  "releaseNotes": "1.3.8：内置智能体支持由已安装校园模块动态提供校园工具、参数与排课规则，后续校园智能体迭代无需升级主包；同步发布西交校园模块 v58。",
-  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.8-arm64.apk",
-  "sizeBytes": 28947508,
-  "sha256": "6787eed443ff2f1914e2ef276cf42fac4b7337a95d340aa63a5780cf03fc0c14",
+  "versionCode": 41,
+  "versionName": "1.3.9",
+  "releaseNotes": "1.3.9：内置智能体新增手机直接控制（无障碍点击、输入、批量操作与微信发消息），优化屏幕快照与等待策略以提升操作速度并降低 Token 消耗，补充图片转 PDF、评教等直达能力。",
+  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.9-arm64.apk",
+  "sizeBytes": 29127788,
+  "sha256": "69fd4458847e27679465e666c036592a51d8abde06827e89b7e4e654da699767",
   "downloads": [
     {
       "name": "服务器",
-      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.8-arm64.apk"
+      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.9-arm64.apk"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.8/boxseek-1.3.8-arm64.apk"
+      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.9/boxseek-1.3.9-arm64.apk"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "versionCode": 41,
   "versionName": "1.3.9",
-  "releaseNotes": "1.3.9：内置智能体新增手机直接控制（无障碍点击、输入、批量操作与微信发消息），优化屏幕快照与等待策略以提升操作速度并降低 Token 消耗，补充图片转 PDF、评教等直达能力。",
+  "releaseNotes": "1.3.9：内置智能体新增手机直接控制与三级操作审批（全部允许 / 按需确认 / 始终询问），敏感操作可“请你审批”并选择拒绝、同意本次或全部同意；同时优化屏幕快照与等待策略以提升操控速度并降低 Token 消耗，补充图片转 PDF、评教等直达能力。",
   "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.9-arm64.apk",
-  "sizeBytes": 29127788,
-  "sha256": "69fd4458847e27679465e666c036592a51d8abde06827e89b7e4e654da699767",
+  "sizeBytes": 29144172,
+  "sha256": "b986a23e1436d9398ead23950d0cb92317594e8c427fc0277838f5066f49cbb7",
   "downloads": [
     {
       "name": "服务器",
@@ -16,3 +16,4 @@
     }
   ]
 }
+

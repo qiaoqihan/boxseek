@@ -1,19 +1,18 @@
 {
-  "versionCode": 41,
-  "versionName": "1.3.9",
-  "releaseNotes": "1.3.9：内置智能体新增手机直接控制与三级操作审批（全部允许 / 按需确认 / 始终询问），敏感操作可“请你审批”并选择拒绝、同意本次或全部同意；同时优化屏幕快照与等待策略以提升操控速度并降低 Token 消耗，补充图片转 PDF、评教等直达能力。",
-  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.9-arm64.apk",
-  "sizeBytes": 29144172,
-  "sha256": "b986a23e1436d9398ead23950d0cb92317594e8c427fc0277838f5066f49cbb7",
+  "versionCode": 42,
+  "versionName": "1.3.10",
+  "releaseNotes": "1.3.10：内置智能体手机控制批处理新增条件/可选步骤与逐步校验，支持收起键盘；改进输入等待与失败快照，跨应用操作更稳定、更省 Token。",
+  "apkUrl": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.10-arm64.apk",
+  "sizeBytes": 29209708,
+  "sha256": "011a22678e7b6c10cb6c98a8c5c6a7935df592afa23b021422993becf27f4c12",
   "downloads": [
     {
       "name": "服务器",
-      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.9-arm64.apk"
+      "url": "https://boxseek.curiousfolio.cn/downloads/boxseek-1.3.10-arm64.apk"
     },
     {
       "name": "GitHub",
-      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.9/boxseek-1.3.9-arm64.apk"
+      "url": "https://github.com/qiaoqihan/boxseek/releases/download/v1.3.10/boxseek-1.3.10-arm64.apk"
     }
   ]
 }
-
